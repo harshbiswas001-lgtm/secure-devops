@@ -17,3 +17,5 @@ jobs:
         uses: zaproxy/action-baseline@v0.15.0
         with:
           target: 'https://harshbiswas001-lgtm.github.io/secure-devops/'
+          fail_action: false
+          allow_issue_writing: false 
